@@ -15,7 +15,10 @@ Conky and xmobar are in the same category in speed. Conky has a slightly differe
 monky + ongybar performs on par with i3status+i3bar currently. The current way is going over dzen syntax, which is parsed in parts by the ongybar. I will redo the tests when I have proper binary protocol set up.
 
 ## Screenshots from powertop:
-# Note: i3bar/i3status is green, monky/ongybar is green. Conky/xmobar blue (though I have forgot to mark conky in one of them)
+# Legend:
+* i3bar/i3status is green
+* monky/ongybar is red
+* Conky/xmobar blue (though I have forgot to mark conky in one of them)
 ![powertop screen 1](http://i.imgur.com/xJYsYFk.png)
 ![powertop screen 2](http://i.imgur.com/M9wZald.png)
 
