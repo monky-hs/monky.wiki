@@ -8,11 +8,12 @@ Not included:
 * monky + dzen
 
 ## What I found out:
-i3status + i3bar are surprisingly fast. They currently beat everything. Either for performance or for feature completenes.
+i3status + i3bar are surprisingly fast. They currently beat everything. Either for performance or for feature completenes. The downside being, that i3bar only works inside the i3wm and i3status having a rather special monitor set based on developer opinions.
 
 Conky and xmobar are in the same category in speed. Conky has a slightly different goal compared to the other projects here though.
 
-monky + ongybar performs on par with i3status+i3bar currently. The current way is going over dzen syntax, which is parsed in parts by the ongybar. I will redo the tests when I have proper binary protocol set up.
+monky + ongybar performs on par with i3status+i3bar currently. 
+The current way is going over dzen syntax, which is parsed in parts by the ongybar. I will redo the tests when I have proper binary protocol set up.
 
 ## Screenshots from powertop:
 # Legend:
